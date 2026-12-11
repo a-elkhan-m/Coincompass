@@ -1,0 +1,180 @@
+/* --- ЦВЕТОВЫЕ СХЕМЫ (ТЕМЫ) --- */
+
+/* Тема 0: Классическая ночь (по умолчанию) */
+body.theme-0 {
+  --bg: #1a1a2e;
+  --panel: #16213e;
+  --border: #0f3460;
+  --text: #e0e0e0;
+  --accent: #34d399; /* Зеленый */
+  --price: #fbbf24;  /* Золотой */
+}
+
+/* Тема 1: Киберпанк (Неон) */
+body.theme-1 {
+  --bg: #2b0f3b;
+  --panel: #3d1653;
+  --border: #7b2cbf;
+  --text: #f8e1ff;
+  --accent: #ff007f; /* Розовый */
+  --price: #00ffff;  /* Голубой */
+}
+
+/* Тема 2: Матрица (Хакерская) */
+body.theme-2 {
+  --bg: #0d1b0d;
+  --panel: #142b14;
+  --border: #1f4d1f;
+  --text: #b3ffb3;
+  --accent: #39ff14; /* Ярко-зеленый */
+  --price: #ccff00;  /* Лаймовый */
+}
+
+/* --- БАЗОВЫЕ СТИЛИ --- */
+body {
+  font-family: 'Press Start 2P', cursive;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  image-rendering: pixelated;
+  transition: background 0.4s, color 0.4s;
+}
+
+/* Кнопка смены темы */
+.theme-cycle-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.7rem;
+  padding: 10px;
+  background: var(--panel);
+  color: var(--accent);
+  border: 3px solid var(--border);
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--border);
+  transition: all 0.2s;
+  z-index: 100;
+}
+.theme-cycle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 5px 5px 0 var(--border);
+}
+.theme-cycle-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+header { text-align: center; margin-bottom: 40px; }
+h1 { font-size: 1.5rem; color: var(--price); text-shadow: 3px 3px 0 var(--border); margin-bottom: 15px; }
+.subtitle { font-size: 0.7rem; color: var(--text); opacity: 0.8; }
+
+main { max-width: 900px; width: 100%; }
+section { margin-bottom: 40px; }
+h2 { 
+  font-size: 1rem; 
+  color: var(--accent); 
+  border-bottom: 3px dashed var(--accent); 
+  padding-bottom: 10px; 
+  margin-bottom: 15px;
+}
+
+/* Сетка курсов */
+.rates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+.rate-card {
+  background: var(--panel);
+  border: 3px solid var(--border);
+  padding: 15px;
+  text-align: center;
+  box-shadow: 5px 5px 0 var(--border);
+  transition: background 0.4s, border 0.4s, box-shadow 0.4s;
+}
+.rate-card .flag { font-size: 1.8rem; margin-bottom: 10px; }
+.rate-card h3 { font-size: 0.8rem; margin: 5px 0; color: var(--text); }
+.rate-card .price { font-size: 0.9rem; color: var(--price); }
+
+/* Конвертер */
+.cross-converter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel);
+  padding: 20px;
+  border: 3px solid var(--border);
+  box-shadow: 5px 5px 0 var(--border);
+  transition: background 0.4s, border 0.4s, box-shadow 0.4s;
+}
+.cross-converter input, .cross-converter select {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.7rem;
+  padding: 10px;
+  background: var(--bg);
+  color: var(--text);
+  border: 2px solid var(--accent);
+  outline: none;
+}
+.cross-converter input[type="number"] { width: 80px; }
+.cross-converter input[type="text"] { width: 120px; text-align: right; color: var(--price); }
+.eq { color: var(--accent); font-size: 1rem; }
+
+/* Поиск */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.search-box input {
+  flex: 1;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.7rem;
+  padding: 12px;
+  background: var(--panel);
+  color: var(--text);
+  border: 3px solid var(--border);
+}
+.search-box button {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 0.7rem;
+  padding: 10px 20px;
+  background: var(--accent);
+  color: var(--bg);
+  border: 3px solid var(--border);
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--border);
+}
+.search-box button:active { transform: translate(3px, 3px); box-shadow: none; }
+
+.search-result {
+  background: var(--panel);
+  border: 3px solid var(--border);
+  padding: 20px;
+  box-shadow: 5px 5px 0 var(--border);
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+.search-result .val { color: var(--price); }
+
+/* История */
+.history-section ul {
+  list-style: none;
+  padding: 0;
+}
+.history-section li {
+  background: var(--panel);
+  border-left: 5px solid var(--price);
+  padding: 12px;
+  margin-bottom: 10px;
+  font-size: 0.7rem;
+  color: var(--text);
+  transition: background 0.4s;
+}
+.hidden { display: none !important; }

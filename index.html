@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coin Compass — Ретро-курсы</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-0">
+  <!-- Кнопка смены стиля -->
+  <button id="themeCycleBtn" class="theme-cycle-btn">
+    <i class="fa-solid fa-palette"></i> Стиль
+  </button>
+
+  <header>
+    <h1><i class="fa-solid fa-compass"></i> Coin Compass</h1>
+    <p class="subtitle">Твой путеводитель по валютам</p>
+  </header>
+
+  <main>
+    <section class="rates-section">
+      <h2><i class="fa-solid fa-coins"></i> Табло курсов</h2>
+      <div id="ratesGrid" class="rates-grid"></div>
+    </section>
+
+    <section class="cross-section">
+      <h2><i class="fa-solid fa-right-left"></i> Торговый пост</h2>
+      <div class="cross-converter">
+        <input type="number" id="crossAmount" value="100" min="0">
+        <select id="crossFrom">
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="KZT">KZT</option>
+          <option value="RUB">RUB</option>
+          <option value="KGS">KGS</option>
+        </select>
+        <span class="eq">=</span>
+        <input type="text" id="crossResult" readonly>
+        <select id="crossTo">
+          <option value="EUR">EUR</option>
+          <option value="USD">USD</option>
+          <option value="KZT">KZT</option>
+          <option value="RUB">RUB</option>
+          <option value="KGS">KGS</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="search-section">
+      <h2><i class="fa-solid fa-magnifying-glass"></i> Атлас мира</h2>
+      <div class="search-box">
+        <input type="text" id="countryInput" placeholder="Введите локацию...">
+        <button id="searchBtn">Сканировать</button>
+      </div>
+      <div id="searchResult" class="search-result hidden"></div>
+    </section>
+
+    <section class="history-section">
+      <h2><i class="fa-solid fa-clock-rotate-left"></i> Журнал операций</h2>
+      <ul id="historyList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
