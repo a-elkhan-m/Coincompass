@@ -1,9 +1,7 @@
-# 🧭 Coin Compass
+#  Coin Compass
 
-**Твой путеводитель по валютам** — ретро-сайт в пиксельном стиле с курсами валют к кыргызскому сому (KGS).
-
-🔗 **Сайт:** https://a-elkhan-m.github.io/Coincompass/
-🎨 **Дизайн в Figma:** https://www.figma.com/design/Ibf1mAWIpWmMU6Xg587O1f/Untitled?node-id=0-1&t=jI8LIV5IL2TZn1PL-1
+ **Сайт:** https://a-elkhan-m.github.io/Coincompass/
+ **Дизайн в Figma:** https://www.figma.com/design/Ibf1mAWIpWmMU6Xg587O1f/Untitled?node-id=0-1&t=jI8LIV5IL2TZn1PL-1
 
 ---
 
@@ -79,4 +77,4 @@ cd Coincompass
 ## Автор
 
 **Арапбаев Эльхан**, группа SCA-125C
-Ala-Too International University
+Ala-Too International Colledge
